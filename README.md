@@ -19,7 +19,6 @@ I've spent **8 years** supporting PR Specialists in the CommTech world. This exp
 | **[HTMLClean](https://github.com/brandonlopezh/HTMLClean)** | HTML sanitizer for news releases that strips unsafe markup and normalizes formatting for CMS WYSIWYG editors | JavaScript, HTML | *Local Setup* |
 | **[LLM Evaluator](https://github.com/brandonlopezh/LLM-evaluator-test)** | Automated test frameworks to validate quality and safety of AI-generated educational content | Python, Hugging Face | *Local Setup* |
 | **[ATS Bot](https://github.com/brandonlopezh/ArtyATSbot)** | Reimagining recruitment by leveraging Gemini to move beyond keywords and focus on true candidate potential | Next.js, Gemini | *Local Setup* |
-| **[WCAG Table Formatter](https://github.com/brandonlopezh/WCAG-TABLE-FORMATTER)** | Accessibility-first tool to simplify WCAG-compliant styling for complex data tables | JavaScript, HTML, CSS | *Local Setup* |
 
 ## 🛠️ Technologies & Tools
 
