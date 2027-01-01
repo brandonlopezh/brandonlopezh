@@ -18,7 +18,6 @@ I've spent **8 years** supporting PR Specialists in the CommTech world. This exp
 | **[Sigo Aqui](https://github.com/brandonlopezh/sigo-aqui)** | Digital legacy app that maps personality, values, and voice into a structured profile to power a personal AI persona | HTML, JavaScript | [Live Demo](https://sigo-aqui.vercel.app/) |
 | **[HTMLClean](https://github.com/brandonlopezh/HTMLClean)** | HTML sanitizer for news releases that strips unsafe markup and normalizes formatting for CMS WYSIWYG editors | JavaScript, HTML | *Local Setup* |
 | **[LLM Evaluator](https://github.com/brandonlopezh/LLM-evaluator-test)** | Automated test frameworks to validate quality and safety of AI-generated educational content | Python, Hugging Face | *Local Setup* |
-| **[ATS Bot](https://github.com/brandonlopezh/ArtyATSbot)** | Reimagining recruitment by leveraging Gemini to move beyond keywords and focus on true candidate potential | Next.js, Gemini | *Local Setup* |
 
 ## 🛠️ Technologies & Tools
 
